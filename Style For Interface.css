@@ -1,0 +1,47 @@
+body{
+    background-color:seagreen;
+}
+
+.Top{
+    color:brown;
+    background-color:sandybrown;
+    text-align: center;
+    border-radius: 10px;
+    width: 460px;
+} 
+
+.Bottom{
+    color:brown;
+    background-color:sandybrown;
+    text-align: center;
+    border-radius: 10px;
+    width: 250px;
+}
+
+a[href="FLORITA - INTERFACE.html"]{
+    color: black;
+    text-align: center;
+    background-color: rgb(240, 230, 140);
+    border: 2px solid rgb(2, 2, 2);
+    width: 100px;
+    border-radius: 10px;
+    padding-bottom: 10px;
+    padding-top: 10px;
+    text-decoration: none;
+}
+
+h3{
+    color: brown;
+    background-color:sandybrown;
+    text-align: center;
+}
+
+a[href="FLORITA - HOME 1.html"]{
+    text-align: center;
+    background-color: rgb(240, 230, 140);
+    border: 2px solid rgb(2, 2, 2);
+    border-radius: 10px;
+    text-decoration: none;
+}
+
+
